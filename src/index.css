@@ -1,0 +1,152 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: all;
+}
+
+@plugin "daisyui/theme" {
+  name: "custom-red";
+  default: false;
+  prefersdark: false;
+  color-scheme: "light";
+
+  --color-base-100: oklch(100% 0 0);          /* Primária (Fundo Principal): #FFFFFF */
+  --color-base-200: oklch(96% 0.003 264.542); /* Intermediária (Card/Painel): #F5F5F5 (Próximo ao Gray-100 padrão) */
+  --color-base-300: oklch(92% 0.006 264.531); /* Usando um cinza um pouco mais escuro para profundidade */
+  --color-base-content: oklch(21% 0.034 264.665); /* Texto Principal: #212121 (OKLCH exato) */
+
+  --color-primary: oklch(47% 0.17 19.33);      /* Marca Principal: #C62828 (Um vermelho profundo - Padrão do M. Design Red-700) */
+  --color-primary-content: oklch(100% 0 0);    /* Texto sobre Marca: Branco */
+  
+  --color-secondary: oklch(72% 0.185 24.58);   /* Ação (Destaque): #FF5252 (Um vermelho mais claro e vibrante - Padrão do M. Design Red-A200) */
+  --color-secondary-content: oklch(20% 0.005 247.839); /* Texto sobre Ação: Preto ou Cinza escuro */
+
+  --color-accent: oklch(72% 0.185 24.58);      /* Accent: Usando a mesma cor de Ação/Destaque */
+  --color-accent-content: oklch(20% 0.005 247.839); /* Texto sobre Accent: Preto ou Cinza escuro */
+
+  --color-neutral: oklch(16% 0.002 247.839);   /* Neutro Escuro (Rodapé): #121212 (OKLCH exato) */
+  --color-neutral-content: oklch(100% 0 0);    /* Texto sobre Neutro Escuro: Branco */
+
+  /*
+   * CORES DE FEEDBACK
+   */
+  --color-info: oklch(78% 0.154 211.53);       /* Info: Padrão do DaisyUI (Azul) */
+  --color-info-content: oklch(30% 0.056 229.695);
+  
+  --color-success: oklch(62% 0.155 142.92);    /* Apoio (Sucesso): #4CAF50 (Verde Padrão do M. Design Green-600) */
+  --color-success-content: oklch(100% 0 0);    /* Texto sobre Sucesso: Branco */
+
+  --color-warning: oklch(82% 0.189 84.429);    /* Warning: Padrão do DaisyUI (Amarelo) */
+  --color-warning-content: oklch(27% 0.077 45.635);
+  
+  --color-error: oklch(71% 0.202 349.761);     /* Error: Padrão do DaisyUI (Vermelho de erro) */
+  --color-error-content: oklch(28% 0.109 3.907);
+
+  /*
+   * VARIÁVEIS DE COMPONENTE (Mantidas no Padrão do Light Theme)
+   */
+  --radius-selector: 0.5rem;
+  --radius-field: 2rem;
+  --radius-box: 0rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 1;
+}
+
+
+
+@plugin "daisyui/theme" {
+  name: "aids";
+  default: true;
+  prefersdark: true;
+  color-scheme: "dark";
+  --color-base-100: oklch(27% 0.046 192.524);
+  --color-base-200: oklch(38% 0.063 188.416);
+  --color-base-300: oklch(43% 0.078 188.216);
+  --color-base-content: oklch(95% 0.051 180.801);
+  --color-primary: oklch(59% 0.145 163.225);
+  --color-primary-content: oklch(97% 0.021 166.113);
+  --color-secondary: oklch(54% 0.281 293.009);
+  --color-secondary-content: oklch(96% 0.016 293.756);
+  --color-accent: oklch(54% 0.245 262.881);
+  --color-accent-content: oklch(97% 0.014 254.604);
+  --color-neutral: oklch(43% 0.078 188.216);
+  --color-neutral-content: oklch(98% 0.014 180.72);
+  --color-info: oklch(70% 0.165 254.624);
+  --color-info-content: oklch(28% 0.091 267.935);
+  --color-success: oklch(84% 0.238 128.85);
+  --color-success-content: oklch(27% 0.072 132.109);
+  --color-warning: oklch(85% 0.199 91.936);
+  --color-warning-content: oklch(28% 0.066 53.813);
+  --color-error: oklch(71% 0.202 349.761);
+  --color-error-content: oklch(28% 0.109 3.907);
+  --radius-selector: 1rem;
+  --radius-field: 1rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 1;
+}
+
+
+@plugin "daisyui/theme" {
+  name: "mible-dark";
+  default: true;
+  prefersdark: true;
+  color-scheme: "light";
+  --color-base-100: oklch(98% 0 0);
+  --color-base-200: oklch(96% 0.001 286.375);
+  --color-base-300: oklch(92% 0.004 286.32);
+  --color-base-content: oklch(21% 0.006 285.885);
+  --color-primary: oklch(67% 0.182 276.935);
+  --color-primary-content: oklch(25% 0.09 281.288);
+  --color-secondary: oklch(71% 0.203 305.504);
+  --color-secondary-content: oklch(29% 0.149 302.717);
+  --color-accent: oklch(74% 0.238 322.16);
+  --color-accent-content: oklch(29% 0.136 325.661);
+  --color-neutral: oklch(37% 0.013 285.805);
+  --color-neutral-content: oklch(98% 0 0);
+  --color-info: oklch(60% 0.126 221.723);
+  --color-info-content: oklch(98% 0.019 200.873);
+  --color-success: oklch(60% 0.118 184.704);
+  --color-success-content: oklch(98% 0.014 180.72);
+  --color-warning: oklch(68% 0.162 75.834);
+  --color-warning-content: oklch(98% 0.026 102.212);
+  --color-error: oklch(58% 0.253 17.585);
+  --color-error-content: oklch(96% 0.015 12.422);
+  --radius-selector: 0rem;
+  --radius-field: 2rem;
+  --radius-box: 1rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 2px;
+  --depth: 0;
+  --noise: 0;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hidden {
+  scrollbar-width: none;
+}
+
+
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.15s ease-out;
+}
